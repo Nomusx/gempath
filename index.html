@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Soul Gem Counter</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="stars"></div>
+
+<div class="wrap">
+
+  <header>
+    <div class="crest"></div>
+    <h1>Gem Path</h1>
+    <p>Skill level &amp; Soul Gem calculator</p>
+  </header>
+
+  <div class="card">
+
+    <div class="tabs">
+      <button class="tab-btn active" data-tab="t1">Soul Gems → Skill</button>
+      <button class="tab-btn" data-tab="t2">Skill → Soul Gems</button>
+    </div>
+
+    <!-- TAB 1 -->
+    <div class="panel active" id="t1">
+
+      <label for="soulGems">Soul Gems</label>
+      <div class="amount-row">
+        <input type="text" inputmode="numeric" id="soulGems" placeholder="e.g. 500">
+        <div class="unit-chain" id="unitChain">
+          <div class="unit-chip" data-unit="1">none</div>
+          <div class="unit-chip" data-unit="1000">K</div>
+          <div class="unit-chip active" data-unit="1000000">M</div>
+          <div class="unit-chip" data-unit="1000000000">B</div>
+          <div class="unit-chip" data-unit="1000000000000">T</div>
+          <div class="unit-chip" data-unit="1000000000000000">Qa</div>
+          <div class="unit-chip" data-unit="1000000000000000000">Qi</div>
+        </div>
+      </div>
+      <div class="preview-amount" id="amountPreview"></div>
+
+      <label>Lowest Skill</label>
+      <div class="skill-chain">
+        <div class="chip active" data-idx="0">Fast Learner</div>
+        <div class="chip" data-idx="1">Quick Feet</div>
+        <div class="chip" data-idx="2">Death Dealer</div>
+        <div class="chip" data-idx="3">Make it Rain</div>
+      </div>
+
+      <label for="lowestLevel">Lowest Skill Level</label>
+      <input type="text" inputmode="numeric" id="lowestLevel" placeholder="e.g. 162">
+
+      <div class="result">
+        <div class="label">Result</div>
+        <div class="value" id="skillResult">Final Level: 0</div>
+      </div>
+
+    </div>
+
+    <!-- TAB 2 -->
+    <div class="panel" id="t2">
+
+      <label for="currentLvl">Current Skill Level</label>
+      <input type="text" inputmode="numeric" id="currentLvl" placeholder="e.g. 100">
+
+      <label for="targetLvl">Target Skill Level</label>
+      <input type="text" inputmode="numeric" id="targetLvl" placeholder="e.g. 150">
+
+      <div class="result">
+        <div class="label">Needed Soul Gems</div>
+        <div class="value" id="gemResult">0</div>
+      </div>
+
+    </div>
+
+  </div>
+
+  <footer>Created by Nomus</footer>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
